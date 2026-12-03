@@ -99,6 +99,7 @@ const DICT = {
     'f.lblDesc': 'Descripción del proyecto',
     'f.msgOutro': 'Quedo atento a su asesoría y propuesta. Muchas gracias.',
     'wa.float': 'WhatsApp',
+    'l.badge': 'EDC • +10 AÑOS',
     'l.eye': 'ACCESO CORPORATIVO',
     'l.title': 'Iniciar sesión',
     'l.tag': 'Ingeniería, diseño y solidez en cada obra.',
@@ -106,8 +107,7 @@ const DICT = {
     'l.pass': 'Contraseña',
     'l.btn': 'Entrar',
     'l.err': 'Ingresa un correo válido y contraseña.',
-    'l.invalid': 'Credenciales inválidas.',
-    'l.badge': 'EDC • +10 AÑOS'
+    'l.invalid': 'Credenciales inválidas.'
   },
   en: {
     'nav.home': 'Home',
@@ -207,6 +207,7 @@ const DICT = {
     'f.lblDesc': 'Project description',
     'f.msgOutro': 'Looking forward to your guidance and proposal. Thank you.',
     'wa.float': 'WhatsApp',
+    'l.badge': 'EDC • 10+ YEARS',
     'l.eye': 'CORPORATE ACCESS',
     'l.title': 'Sign in',
     'l.tag': 'Engineering, design, and reliability on every site.',
@@ -214,8 +215,7 @@ const DICT = {
     'l.pass': 'Password',
     'l.btn': 'Sign in',
     'l.err': 'Enter a valid email and password.',
-    'l.invalid': 'Invalid credentials.',
-    'l.badge': 'EDC • 10+ YEARS'
+    'l.invalid': 'Invalid credentials.'
   },
   fr: {
     'nav.home': 'Accueil',
@@ -315,6 +315,7 @@ const DICT = {
     'f.lblDesc': 'Description du projet',
     'f.msgOutro': 'Dans l’attente de votre retour et de votre proposition. Merci.',
     'wa.float': 'WhatsApp',
+    'l.badge': 'EDC • +10 ANS',
     'l.eye': 'ACCÈS ENTREPRISE',
     'l.title': 'Connexion',
     'l.tag': 'Ingénierie, conception et fiabilité sur chaque chantier.',
@@ -322,8 +323,7 @@ const DICT = {
     'l.pass': 'Mot de passe',
     'l.btn': 'Se connecter',
     'l.err': 'Saisissez un e-mail valide et un mot de passe.',
-    'l.invalid': 'Identifiants invalides.',
-    'l.badge': 'EDC • +10 ANS'
+    'l.invalid': 'Identifiants invalides.'
   }
 };
 
@@ -379,10 +379,27 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const burger = document.getElementById('burger');
+  const drawer = document.getElementById('navDrawer');
   const links = document.getElementById('navLinks');
-  burger.addEventListener('click', () => links.classList.toggle('open'));
+
+  const closeMenu = () => {
+    drawer.classList.remove('open');
+    burger.classList.remove('active');
+    burger.setAttribute('aria-expanded', 'false');
+  };
+
+  burger.addEventListener('click', () => {
+    const isOpen = drawer.classList.toggle('open');
+    burger.classList.toggle('active', isOpen);
+    burger.setAttribute('aria-expanded', String(isOpen));
+  });
+
   links.querySelectorAll('a').forEach((a) => {
-    a.addEventListener('click', () => links.classList.remove('open'));
+    a.addEventListener('click', closeMenu);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) closeMenu();
   });
 
   document.querySelectorAll('.filter-chip').forEach((chip) => {
@@ -452,7 +469,10 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('loginMsg').textContent = '';
   };
 
-  document.getElementById('openLogin').addEventListener('click', () => toggleLogin(true));
+  document.getElementById('openLogin').addEventListener('click', () => {
+    closeMenu();
+    toggleLogin(true);
+  });
   document.getElementById('closeLogin').addEventListener('click', () => toggleLogin(false));
   document.getElementById('loginBg').addEventListener('click', () => toggleLogin(false));
 
@@ -516,6 +536,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape') {
       if (loginModal.classList.contains('open')) toggleLogin(false);
       if (workModal.classList.contains('open')) closeWorkModal();
+      closeMenu();
     }
   });
 
