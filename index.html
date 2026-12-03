@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDC — Estructura Diseño y Construcciones Civiles S.A.S.</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logo-edc.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo-edc.png" />
+  <link rel="apple-touch-icon" href="assets/images/logo-edc.png" />
+  <meta
+    name="description"
+    content="Estructura Diseño y Construcciones Civiles S.A.S. — Más de 10 años de experiencia en estructuras metálicas, viviendas, pérgolas, puertas y ventanas, cubiertas, obras civiles, planos e inspecciones."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        <span class="brand-logo-frame">
+          <img
+            src="assets/images/logo-edc.png"
+            alt="Logo EDC Estructura Diseño y Construcciones Civiles S.A.S."
+            class="brand-logo-img"
+          />
+        </span>
+        <div>
+          <span class="brand-edc">EDC</span>
+          <span class="brand-sub">ESTRUCTURA • DISEÑO • CONSTRUCCIONES CIVILES S.A.S</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" data-t="nav.home">Inicio</a>
+        <a href="#nosotros" data-t="nav.about">Nosotros</a>
+        <a href="#servicios" data-t="nav.services">Servicios</a>
+        <a href="#proyectos" data-t="nav.projects">Proyectos</a>
+        <a href="#cotizaciones" data-t="nav.quote">Cotizaciones</a>
+        <a href="#contacto" data-t="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav-tools">
+        <div class="lang-group" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="es" title="Español">
+            <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="24" height="8" y="0" fill="#FCD116" />
+              <rect width="24" height="4" y="8" fill="#003893" />
+              <rect width="24" height="4" y="12" fill="#CE1126" />
+            </svg>
+            <span>ES</span>
+          </button>
+
+          <button type="button" class="lang-btn" data-lang="en" title="English">
+            <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="24" height="16" fill="#012169" />
+              <path d="M0 0L24 16M24 0L0 16" stroke="#FFFFFF" stroke-width="3" />
+              <path d="M0 0L24 16M24 0L0 16" stroke="#C8102E" stroke-width="1.5" />
+              <path d="M12 0V16M0 8H24" stroke="#FFFFFF" stroke-width="5" />
+              <path d="M12 0V16M0 8H24" stroke="#C8102E" stroke-width="3" />
+            </svg>
+            <span>EN</span>
+          </button>
+
+          <button type="button" class="lang-btn" data-lang="fr" title="Français">
+            <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="8" height="16" x="0" fill="#0055A4" />
+              <rect width="8" height="16" x="8" fill="#FFFFFF" />
+              <rect width="8" height="16" x="16" fill="#EF4135" />
+            </svg>
+            <span>FR</span>
+          </button>
+        </div>
+
+        <button type="button" class="theme-btn" id="themeBtn" aria-label="Cambiar esquema de color" aria-pressed="false">
+          <span class="theme-pill">
+            <span class="theme-knob"></span>
+          </span>
+          <span id="themeText">Claro</span>
+        </button>
+
+        <button type="button" class="login-trigger" id="openLogin" data-t="nav.login">Login</button>
+
+        <button type="button" class="burger" id="burger" aria-label="Menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 1. INICIO (HERO GRANDE Y MODERNO) ================= -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <img
+        src="assets/images/hero-principal.jpg"
+        alt="Arquitectura moderna y estructura metálica EDC"
+      />
+    </div>
+    <div class="hero-veil"></div>
+
+    <div class="container hero-inner">
+      <span class="hero-kicker hero-stagger" data-t="hero.kicker">
+        ESTRUCTURA DISEÑO Y CONSTRUCCIONES CIVILES S.A.S · +10 AÑOS DE EXPERIENCIA
+      </span>
+      <h1 class="hero-stagger" data-t="hero.title">Estructuras sólidas con visión arquitectónica</h1>
+      <p class="hero-stagger" data-t="hero.sub">
+        Respaldados por más de 10 años de trayectoria en estructuras metálicas, viviendas, pérgolas, obras civiles, planos e inspecciones técnicas.
+      </p>
+      <div class="hero-actions hero-stagger">
+        <a href="#cotizaciones" class="btn-light" data-t="hero.cta1">Solicitar cotización &rsaquo;</a>
+        <a id="heroWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-glass" data-t="hero.cta2">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-strip">
+      <div class="container strip-grid">
+        <div class="strip-item"><span>01</span><span data-t="p.exp">Trayectoria consolidada en el sector</span></div>
+        <div class="strip-item"><span>02</span><span data-t="p.sol">Ingeniería y diseño a medida</span></div>
+        <div class="strip-item"><span>03</span><span data-t="p.com">Rigurosidad técnica en cada etapa</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. PROYECTOS ================= -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow" data-t="proj.eye">PORTAFOLIO VISUAL</span>
+          <h2 data-t="proj.title">Obras y Proyectos Realizados</h2>
+        </div>
+
+        <div class="filters" id="filters">
+          <button type="button" class="filter-chip active" data-f="all" data-t="f.all">Todos</button>
+          <button type="button" class="filter-chip" data-f="steel" data-t="s.1">Estructuras Metálicas</button>
+          <button type="button" class="filter-chip" data-f="housing" data-t="s.2">Viviendas</button>
+          <button type="button" class="filter-chip" data-f="pergolas" data-t="s.pergolas">Pérgolas</button>
+          <button type="button" class="filter-chip" data-f="doors" data-t="s.3">Puertas y Ventanas</button>
+          <button type="button" class="filter-chip" data-f="roofs" data-t="s.4">Cubiertas y Techos</button>
+          <button type="button" class="filter-chip" data-f="civil" data-t="s.5">Obras Civiles</button>
+        </div>
+      </div>
+
+      <div class="gallery-4" id="gallery">
+        <!-- ESTRUCTURAS METÁLICAS -->
+        <article class="work-card reveal" data-cat="steel">
+          <img src="assets/images/estructura-1.jpg" alt="Montaje de estructura metálica en acero" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.1">Estructuras Metálicas</span>
+            <h3 data-t="w.1t">Pórticos y Vigas de Acero</h3>
+            <p data-t="w.1d">Cálculo, corte e izaje de perfiles estructurales.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="steel">
+          <img src="assets/images/estructura-2.jpg" alt="Ensamblaje y unión de estructura metálica" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.1">Estructuras Metálicas</span>
+            <h3 data-t="w.2t">Estructura para Bodega y Planta</h3>
+            <p data-t="w.2d">Uniones controladas y alta capacidad de carga.</p>
+          </div>
+        </article>
+
+        <!-- VIVIENDAS -->
+        <article class="work-card reveal" data-cat="housing">
+          <img src="assets/images/vivienda-1.jpg" alt="Diseño y construcción de vivienda moderna" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.2">Viviendas</span>
+            <h3 data-t="w.3t">Vivienda de Línea Moderna</h3>
+            <p data-t="w.3d">Distribución funcional y ejecución llave en mano.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="housing">
+          <img src="assets/images/vivienda-2.jpg" alt="Casa residencial terminada" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.2">Viviendas</span>
+            <h3 data-t="w.4t">Casa Residencial con Jardín</h3>
+            <p data-t="w.4d">Acabados interiores cálidos y ventilación natural.</p>
+          </div>
+        </article>
+
+        <!-- PÉRGOLAS -->
+        <article class="work-card reveal" data-cat="pergolas">
+          <img src="assets/images/pergola-1.jpg" alt="Pérgola moderna para patio y terraza" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.pergolas">Pérgolas</span>
+            <h3 data-t="w.p1t">Pérgola Arquitectónica en Patio</h3>
+            <p data-t="w.p1d">Sombra controlada y diseño integrado al espacio exterior.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="pergolas">
+          <img src="assets/images/pergola-2.jpg" alt="Pérgola estructural para zona social" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.pergolas">Pérgolas</span>
+            <h3 data-t="w.p2t">Pérgola para Terraza y Zona Social</h3>
+            <p data-t="w.p2d">Estructura resistente a la intemperie con acabados limpios.</p>
+          </div>
+        </article>
+
+        <!-- PUERTAS Y VENTANAS -->
+        <article class="work-card reveal" data-cat="doors">
+          <img src="assets/images/puertas-ventanas-1.jpg" alt="Ventanales de piso a techo y puertas corredizas" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.3">Puertas y Ventanas</span>
+            <h3 data-t="w.5t">Ventanería Corrediza Amplia</h3>
+            <p data-t="w.5d">Perfiles esbeltos que maximizan la luz natural.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="doors">
+          <img src="assets/images/puertas-ventanas-2.jpg" alt="Puerta principal y ventanería metálica" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.3">Puertas y Ventanas</span>
+            <h3 data-t="w.6t">Puertas y Fachadas Acristaladas</h3>
+            <p data-t="w.6d">Cierres seguros con armonía estética.</p>
+          </div>
+        </article>
+
+        <!-- CUBIERTAS Y TECHOS -->
+        <article class="work-card reveal" data-cat="roofs">
+          <img src="assets/images/cubiertas-1.jpg" alt="Estructura metálica de techo y cubierta" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.4">Cubiertas y Techos</span>
+            <h3 data-t="w.7t">Cubiertas de Gran Luz</h3>
+            <p data-t="w.7d">Sistemas ligeros y resistentes para amplios espacios.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="roofs">
+          <img src="assets/images/cubiertas-2.jpg" alt="Instalación de cubierta arquitectónica" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.4">Cubiertas y Techos</span>
+            <h3 data-t="w.8t">Techos y Aislamiento Térmico</h3>
+            <p data-t="w.8d">Confort interior frente a lluvia y radiación solar.</p>
+          </div>
+        </article>
+
+        <!-- OBRAS CIVILES -->
+        <article class="work-card reveal" data-cat="civil">
+          <img src="assets/images/obras-civiles-1.jpg" alt="Construcción de obra civil y cimentación" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.5">Obras Civiles</span>
+            <h3 data-t="w.9t">Cimentaciones y Obra Civil</h3>
+            <p data-t="w.9d">Zapatas, placas, muros y adecuaciones estructurales.</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-cat="civil">
+          <img src="assets/images/obras-civiles-2.jpg" alt="Planos e inspección técnica de obra civil" />
+          <div class="work-caption">
+            <span class="work-tag" data-t="s.5">Obras Civiles</span>
+            <h3 data-t="w.10t">Planos e Inspección de Obra</h3>
+            <p data-t="w.10d">Levantamiento de planos, proyectos e informes técnicos.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. SERVICIOS ================= -->
+  <section id="servicios" class="section section-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow" data-t="srv.eye">CATÁLOGO</span>
+          <h2 data-t="srv.title">Especialidades y Servicios</h2>
+        </div>
+        <p class="sec-sub" data-t="srv.sub">
+          Cobertura integral desde la planeación de planos e inspección hasta la obra terminada.
+        </p>
+      </div>
+
+      <div class="services-5">
+        <div class="srv-box reveal">
+          <span class="srv-num">01</span>
+          <h3 data-t="s.1">Estructuras Metálicas</h3>
+          <p data-t="s.1d">Fabricación y montaje de pórticos, cubiertas y estructuras en acero para proyectos industriales, comerciales y residenciales.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">02</span>
+          <h3 data-t="s.2">Diseño y Construcción de Viviendas</h3>
+          <p data-t="s.2d">Edificación de casas nuevas, ampliaciones y reformas integrales adaptadas al terreno y al estilo de cada familia.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">03</span>
+          <h3 data-t="s.pergolas">Pérgolas</h3>
+          <p data-t="s.pergolasd">Diseño y construcción de pérgolas para patios, terrazas y zonas sociales con acabados duraderos.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">04</span>
+          <h3 data-t="s.3">Puertas y Ventanas</h3>
+          <p data-t="s.3d">Suministro e instalación de accesos, ventanales y cerramientos con buen desempeño funcional y estético.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">05</span>
+          <h3 data-t="s.4">Cubiertas y Techos</h3>
+          <p data-t="s.4d">Sistemas de cubierta con adecuada pendiente, fijación y protección contra filtraciones, calor y viento.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">06</span>
+          <h3 data-t="s.5">Obras Civiles</h3>
+          <p data-t="s.5d">Cimentaciones, mampostería, reforzamientos y adecuaciones civiles ejecutadas bajo criterios técnicos.</p>
+        </div>
+        <div class="srv-box reveal">
+          <span class="srv-num">07</span>
+          <h3 data-t="s.6">Otros: Planos, Proyectos e Inspecciones</h3>
+          <p data-t="s.6d">Elaboración de planos de casa o proyecto, estructuración de propuestas e inspecciones técnicas para evaluar el estado de una vivienda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. LA EMPRESA / NOSOTROS ================= -->
+  <section id="nosotros" class="section">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img
+          src="assets/images/nosotros.jpg"
+          alt="Equipo de Estructura Diseño y Construcciones Civiles S.A.S."
+        />
+        <div class="exp-badge">
+          <strong>+10</strong>
+          <span data-t="abt.exp">Años de experiencia</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <span class="eyebrow" data-t="abt.eye">QUIÉNES SOMOS</span>
+        <h2 data-t="abt.title">Criterio técnico y respaldo en cada proyecto</h2>
+        <p data-t="abt.p">
+          Estructura Diseño y Construcciones Civiles S.A.S. cuenta con más de 10 años de experiencia ayudando a clientes particulares y empresas a materializar sus proyectos —ya sea desde cero con planos y diseño, inspeccionando una vivienda existente o ejecutando estructuras, pérgolas y obra civil.
+        </p>
+        <div class="mv-row">
+          <div class="mv-box">
+            <strong data-t="abt.m">Misión</strong>
+            <p data-t="abt.md">Ejecutar obras civiles, estructuras metálicas, viviendas, pérgolas y asesorías técnicas con seriedad, seguridad y cumplimiento.</p>
+          </div>
+          <div class="mv-box">
+            <strong data-t="abt.v">Visión</strong>
+            <p data-t="abt.vd">Consolidarnos como una empresa referente por su calidad constructiva, claridad técnica y confianza con el cliente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. COTIZACIONES & 6. CONTACTO ================= -->
+  <section id="cotizaciones" class="section section-alt">
+    <div class="container quote-contact-grid">
+      <div class="reveal" id="contacto">
+        <span class="eyebrow" data-t="q.eye">COTIZACIONES &amp; CONTACTO</span>
+        <h2 data-t="q.title">Hablemos sobre tu proyecto</h2>
+        <p class="sec-sub quote-sub" data-t="q.sub">
+          Cuéntanos qué necesitas: construcción, estructura metálica, pérgola, planos de casa, desarrollo de proyecto o inspección de vivienda.
+        </p>
+
+        <div class="contact-card">
+          <div><strong>Empresa:</strong> Estructura Diseño y Construcciones Civiles S.A.S.</div>
+          <div><strong data-t="c.exp">Experiencia:</strong> Más de 10 años en el sector</div>
+          <div><strong data-t="c.wa">WhatsApp / Teléfono:</strong> 322 212 8932</div>
+          <div><strong data-t="c.mail">Correo:</strong> contacto.edc.co@gmail.com</div>
+          <div><strong data-t="c.zone">Cobertura:</strong> Colombia</div>
+          <div><strong data-t="c.hours">Atención:</strong> Lun–Vie 7:30–17:30 · Sáb 8:00–12:00</div>
+        </div>
+      </div>
+
+      <form class="form-panel reveal" id="quoteForm" novalidate>
+        <div class="row-2">
+          <div class="field">
+            <label for="fName" data-t="f.name">Nombre o empresa *</label>
+            <input id="fName" type="text" required />
+          </div>
+          <div class="field">
+            <label for="fPhone" data-t="f.phone">Teléfono / WhatsApp *</label>
+            <input id="fPhone" type="tel" placeholder="322 212 8932" required />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="fEmail" data-t="f.email">Correo (opcional)</label>
+            <input id="fEmail" type="email" placeholder="contacto.edc.co@gmail.com" />
+          </div>
+          <div class="field">
+            <label for="fService" data-t="f.service">Servicio requerido *</label>
+            <select id="fService" required>
+              <option value="" data-t="f.pick">Selecciona un servicio</option>
+              <option value="Estructuras Metálicas" data-t="s.1">Estructuras Metálicas</option>
+              <option value="Diseño y Construcción de Viviendas" data-t="s.2">Diseño y Construcción de Viviendas</option>
+              <option value="Pérgolas" data-t="s.pergolas">Pérgolas</option>
+              <option value="Puertas y Ventanas" data-t="s.3">Puertas y Ventanas</option>
+              <option value="Cubiertas y Techos" data-t="s.4">Cubiertas y Techos</option>
+              <option value="Obras Civiles" data-t="s.5">Obras Civiles</option>
+              <option value="Otros (Planos de casa, proyectos o inspecciones)" data-t="f.otherOpt">Otros (Planos de casa, proyectos o inspecciones)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fDesc" data-t="f.desc">Detalles de lo que necesitas *</label>
+          <textarea
+            id="fDesc"
+            rows="3"
+            placeholder="Indica si requieres planos de vivienda, pérgola, formulación de proyecto, inspección técnica o ejecución de obra..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary-solid" data-t="f.send">Generar mensaje y abrir WhatsApp</button>
+        <div class="feedback" id="quoteFeedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-edc">EDC</span>
+          <p>Estructura Diseño y Construcciones Civiles S.A.S.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#inicio" data-t="nav.home">Inicio</a>
+          <a href="#nosotros" data-t="nav.about">Nosotros</a>
+          <a href="#servicios" data-t="nav.services">Servicios</a>
+          <a href="#proyectos" data-t="nav.projects">Proyectos</a>
+          <a href="#cotizaciones" data-t="nav.quote">Cotizaciones</a>
+          <a href="#contacto" data-t="nav.contact">Contacto</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yr"></span> Estructura Diseño y Construcciones Civiles S.A.S. · contacto.edc.co@gmail.com</span>
+        <span class="footer-note">Tel: 322 212 8932 · +10 Años de Experiencia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÓN FLOTANTE WHATSAPP ================= -->
+  <a id="floatWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.12 4.52.72.31 1.28.5 1.71.64.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+    <span data-t="wa.float">WhatsApp</span>
+  </a>
+
+  <!-- ================= MODAL LOGIN ================= -->
+  <div class="modal" id="loginModal" aria-hidden="true">
+    <div class="modal-bg" id="loginBg"></div>
+
+    <div class="login-split" role="dialog" aria-modal="true" aria-labelledby="lTitle">
+      <button type="button" class="modal-close" id="closeLogin" aria-label="Cerrar">&times;</button>
+
+      <aside class="login-visual">
+        <img
+          id="loginSlideImg"
+          src="assets/images/hero-principal.jpg"
+          alt="Estructura arquitectónica EDC"
+        />
+        <div class="login-visual-overlay">
+          <span class="login-badge" data-t="l.badge">EDC • +10 AÑOS</span>
+          <p class="login-company">Estructura Diseño y Construcciones Civiles S.A.S.</p>
+          <p class="login-tagline" data-t="l.tag">Ingeniería, diseño y solidez en cada obra.</p>
+
+          <div class="login-thumbs" id="loginThumbs" aria-label="Cambiar fotografía">
+            <button type="button" class="thumb-dot active" data-img="assets/images/hero-principal.jpg" aria-label="Foto 1"></button>
+            <button type="button" class="thumb-dot" data-img="assets/images/estructura-1.jpg" aria-label="Foto 2"></button>
+            <button type="button" class="thumb-dot" data-img="assets/images/vivienda-1.jpg" aria-label="Foto 3"></button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="login-panel">
+        <span class="eyebrow" data-t="l.eye">ACCESO CORPORATIVO</span>
+        <h3 id="lTitle" data-t="l.title">Iniciar sesión</h3>
+        <p class="login-company-sub">Estructura Diseño y Construcciones Civiles S.A.S.</p>
+
+        <form id="loginForm" class="modal-form" novalidate>
+          <div class="field">
+            <label for="lEmail" data-t="l.email">Correo electrónico</label>
+            <input id="lEmail" type="email" placeholder="usuario@empresa.com" required />
+          </div>
+          <div class="field">
+            <label for="lPass" data-t="l.pass">Contraseña</label>
+            <input id="lPass" type="password" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn-primary-solid" data-t="l.btn">Entrar</button>
+          <div class="feedback" id="loginMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL VISTA PREVIA ================= -->
+  <div class="modal" id="workModal" aria-hidden="true">
+    <div class="modal-bg" id="workBg"></div>
+    <div class="work-preview" role="dialog" aria-modal="true" aria-labelledby="wmTitle">
+      <button type="button" class="modal-close" id="closeWork" aria-label="Cerrar">&times;</button>
+      <img id="wmImg" src="" alt="" />
+      <div class="work-preview-body">
+        <span class="work-tag" id="wmCat"></span>
+        <h3 id="wmTitle"></h3>
+        <p id="wmDesc"></p>
+        <p class="work-preview-company">Estructura Diseño y Construcciones Civiles S.A.S.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
